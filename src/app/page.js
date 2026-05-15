@@ -18,6 +18,8 @@ export default function Home() {
           <Link href="/about">[About]</Link>
 
           <Link href="/updates">[Updates]</Link>
+
+          <a target="_blank" rel="noopener noreferrer" href="https://blog.griphcode.dev">[Blog]</a>
         </div>
       </header>
 
@@ -30,23 +32,20 @@ export default function Home() {
 
         <Lanyard></Lanyard>
 
-      
-
-      
-        <div className={styles.ctas}>
-         
-        </div>
       </main>
+      
       <footer className={styles.footer}>
+
+        
         
        <a target="_blank" rel="noopener noreferrer" href="https://github.com/GriphcodeDev"><GitHub/> GitHub</a>
        <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@griphcode"><Youtube/> Youtube</a>
        <a target="_blank" rel="noopener noreferrer" href="https://discord.gg/yAzmXgvfWe"><MessageCircle/> Discord</a>
         
-       <p>|</p>
+       <p>x</p>
 
         <div className="copyright">
-       <p>© 2025 Griphcode. All rights reserved</p>
+       <p>© 2026 Griphcode. All rights reserved</p>
        </div>
       </footer>
     </div>
